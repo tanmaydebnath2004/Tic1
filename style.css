@@ -1,0 +1,45 @@
+body{
+    background:linear-gradient(135deg, yellow,green,blue);
+    height: 100vh;
+   
+    justify-content: center;
+    align-items: center;
+
+    display: flex;
+    margin: 0;
+}
+.container{
+    display: grid;
+    background: aliceblue;
+    
+    border: 3px solid black;
+    width: 350px;
+    border-radius: 30px;
+    height: 400px;
+    
+    gap: 10px;
+    grid-template-columns: repeat(3, 100px);
+    padding: 20px;
+
+
+    
+}
+
+
+
+
+.card{
+    background: aliceblue;
+    width: 80px;
+    height: 80px;
+    border: 2px solid black;
+    border-radius: 30px;
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+
+}
+
